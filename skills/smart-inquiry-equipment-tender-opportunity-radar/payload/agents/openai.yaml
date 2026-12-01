@@ -1,0 +1,19 @@
+display_name: "智能问询设备招投标商机雷达"
+display_name_en: "Smart Inquiry Equipment Tender Opportunity Radar"
+short_description: "发现智能问询设备与自助终端招投标线索，核验设备配置与验收要求"
+description: "查询各级机关事业单位、政务服务中心与便民大厅、法院诉讼服务中心、税务社保医保经办机构、医院、银行网点、交通场站、景区文博场馆、园区写字楼与国有企业采购智能问询设备与自助服务终端的招标、中标及采购意向公告，覆盖问询一体机与自助查询终端、智能导览与接待问询机器人、语音与多模态交互终端、数字人问询屏、自助取号与叫号终端、服务评价与窗口显示设备、证件识别与读卡模块、内置问询问答知识库与业务办理界面、设备管理平台、系统集成、安装调试、备件耗材、内容更新与维保运维；设备形态与配置、交互方式、知识库范围、接入业务系统、点位数量、部署环境、实施周期与验收标准以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分设备供货与安装部署、交互软件与问询知识库开发、维保与运营三类；门禁通行与人脸识别平台、在线客服与呼叫中心、排队叫号管理软件、智慧大厅整体平台建设、通用视觉算法授权、OCR识别服务不自动纳入。不评价设备性能与厂商排名，不索取办事材料与个人信息。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $smart-inquiry-equipment-tender-opportunity-radar 查找智能问询设备与自助服务终端招投标商机，并依据公告核验设备形态与配置、交互方式、知识库范围、接入业务系统、点位数量、部署环境、实施周期及验收标准。"
+examples_zh:
+  - "查全国近30天智能问询设备采购公告，先看第1页。"
+  - "核验这份招标是否明确写出设备形态与配置、交互方式、知识库范围、接入业务系统、点位数量、部署环境、实施周期及验收标准。"
+  - "分析近6个月智能问询设备招投标公告的地区分布，区分设备供货与安装部署、交互软件与问询知识库开发、维保与运营，说明样本范围与限制。"
+examples_en:
+  - "Find smart inquiry equipment procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states device form and configuration, interaction modes, knowledge scope, systems integrated, site counts, deployment environment, timelines and acceptance criteria."
+  - "Analyze the regional distribution of smart inquiry equipment tenders over the last six months, separating equipment supply, interaction software and knowledge base development, and maintenance, and state the sample limits."
+interface:
+  display_name: "智能问询设备招投标商机雷达"
+  short_description: "发现智能问询设备与自助终端招投标线索，核验设备配置与验收要求"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $smart-inquiry-equipment-tender-opportunity-radar 查找并核验智能问询设备与自助服务终端招投标商机。"
